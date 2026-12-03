@@ -74,7 +74,7 @@ Berkas BMP adalah format penyimpanan citra mentah biner tanpa kompresi *lossy*. 
 |    - Kompresi (4 byte: 0 = BI_RGB tanpa kompresi)          |
 |    - Ukuran Citra Mentah & Resolusi PPM                     |
 +-------------------------------------------------------------+
-| 3. Color Palette / Palet Warna (Khusus citra 8-bit)        |
+| 3. Color Palette / Palet Warna (Khusus citra 8-bit)        |ravi
 |    - 256 entri warna x 4 byte (Blue, Green, Red, Reserved)  |
 |    - Total: 1024 byte tabel warna                           |
 +-------------------------------------------------------------+
